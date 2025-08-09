@@ -1,0 +1,10 @@
+SELECT
+	boost_twenty
+	,boost_fifty
+	,normal_land
+	,rare_land
+	,epic_land
+	,legend_land
+	,seconds_income
+FROM
+	atlas_earth_temporary

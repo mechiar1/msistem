@@ -1,0 +1,10 @@
+@charset "UTF-8";
+/* 共通部分 */
+body {
+    height: 50%;
+	width: 100vw;
+    margin-top: 40vh;
+	margin-left: 0;
+    font-size: 100%;
+	text-align: center;
+}

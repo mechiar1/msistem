@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>ログイン画面</title>
+<!-- CSS -->
+<link href="css/login.css" rel="stylesheet">
+</head>
+<body>
+	<form th:action="@{/loginSubmit}" th:object="${loginForm}" method="post">
+		LoginID&emsp;：<input type="text" th:field="*{loginId}" />
+		<br>
+		PassWord：<input type="text" th:field="*{loginPassword}" />
+		<br>
+		<button type="submit">Login</button>
+	</form>
+</body>
+</html>

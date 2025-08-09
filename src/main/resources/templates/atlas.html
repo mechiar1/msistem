@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Atlas画面</title>
+<!-- CSS -->
+<link href="css/atlas.css" rel="stylesheet">
+</head>
+<body>
+	<form th:action="@{/submit}" method="post">
+		<table th:object="${atlasForm}">
+			<tr>
+				<th><h2>合計収益（今月）</h2></th>
+				<th><h2>本日収支</h2></th>
+			</tr>
+			<tr>
+				<th><h3> <!-- <span th:text="${totalIncome}"></span> --> $</h3></th>
+				<th><h3><span th:text="*{dayIncome}"></span>$</h3></th>
+			</tr>
+			<tr></tr>
+			
+			<tr>
+				<th><h2>ブースト数×20</h2></th>
+				<th><h2>ブースト数×50</h2></th>
+			</tr>
+			<tr>
+				<th><h3><input type="number" th:field="*{boostTwenty}">回</h3></th>
+				<th><h3><input type="number" th:field="*{boostFifty}">回</h3></th>
+			</tr>
+			<tr></tr>
+		</table>
+		<table th:object="${atlasForm}">
+			<tr>
+				<th><h2>所有土地数</h2></th>
+			</tr>
+			<tr>
+				<th><h3>ノーマル</h3></th>
+				<th><h3><input type="number" th:value="*{normalLand}">個</h3></th>
+			</tr>
+			<tr></tr>
+			
+			<tr>
+				<th><h3>レア</h3></th>
+				<th><h3><input type="number" th:value="*{rareLand}">個</h3></th>
+			</tr>
+			<tr></tr>
+			<tr>
+				<th><h3>エピック</h3></th>
+				<th><h3><input type="number" th:value="*{epicLand}">個</h3></th>
+			</tr>
+			<tr></tr>
+			<tr>
+				<th><h3>レジェンド</h3></th>
+				<th><h3><input type="number" th:value="*{legendLand}">個</h3></th>
+			</tr>
+			<tr></tr>
+		</table>
+		<button type="submit">登録</button>
+	</form>
+</body>
+</html>
